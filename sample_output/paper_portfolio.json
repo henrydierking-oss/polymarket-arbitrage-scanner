@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-10-20T06:02:20.307097+00:00",
+  "initial_cash": "500",
+  "free_cash": "490.157890",
+  "committed": "9.842110",
+  "theoretical_locked_edge": "0.157890",
+  "realized_pnl": "0",
+  "positions": [
+    {
+      "timestamp_utc": "2026-10-20T06:02:20.307126+00:00",
+      "market_id": "DEMO-1",
+      "question": "DEMO: Will the test coin exceed its fictional threshold?",
+      "shares_each_side": "10",
+      "hypothetical_cost": "9.842110",
+      "hypothetical_redemption": "10",
+      "theoretical_edge": "0.157890",
+      "disclaimer": "Assumes both legs fill exactly at the sampled order book; NOT realized P&L."
+    }
+  ],
+  "paper_only": true
+}
