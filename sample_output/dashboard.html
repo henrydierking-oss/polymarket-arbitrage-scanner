@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PolyArb Research | Read-only Dashboard</title><style>
+:root {color-scheme:dark; font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:#0a101c;color:#ecf0f7}main{max-width:1100px;margin:0 auto;padding:36px 24px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:30px;letter-spacing:-.8px;margin:12px 0}h2{font-size:17px;margin:0 0 20px}p,small{color:#94a3b8}.tag{background:#1d3340;color:#7ee8c8;padding:7px 12px;border-radius:20px;font-size:12px;font-weight:700}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:12px;margin:18px 0 28px}
+.tiles>div{background:#121f33;padding:20px;border:1px solid #273852;border-radius:14px}small{display:block;font-size:12px;margin-bottom:12px}strong{display:block;font-size:27px;font-variant-numeric:tabular-nums}
+.panel,.paper{background:#121a29;border:1px solid #29374b;border-radius:14px;padding:20px;margin:20px 0;overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:13px;white-space:nowrap}th,td{text-align:left;padding:15px 12px;border-bottom:1px solid #26354a}td:first-child{white-space:normal;min-width:250px;max-width:400px}th{color:#99aabd;font-size:11px;text-transform:uppercase;letter-spacing:.09em}td b{color:#7de8c3}a{color:#c8defb;text-decoration:none}a:hover{text-decoration:underline}
+.summary{display:flex;gap:20px;flex-wrap:wrap}.summary li{display:flex;gap:28px;justify-content:space-between;max-width:380px;padding:8px 0;border-bottom:1px solid #26354a;font-size:13px}ul{padding:0;list-style:none;flex:1}.summary strong{font-size:14px}.warning{background:#44281b;border-radius:8px;padding:12px;color:#ffd5b5}footer{padding:16px 0 40px;line-height:1.6}
+</style></head><body><main>
+<header><div><span class="tag">RESEARCH ONLY • NO ORDERS</span><h1>Polymarket Arbitrage Scanner</h1><p>Snapshot-based theoretical complements, not tradable guarantees</p></div><span style="color:#94a3b8;font-size:12px">2026-10-20T06:02:20.309511+00:00</span></header>
+<div class="tiles"><div><small>Markets discovered</small><strong>4</strong></div>
+<div><small>Paired books evaluated</small><strong>3</strong></div>
+<div><small>Positive theoretical candidates</small><strong>1</strong></div></div>
+<section class="paper"><h2>Paper-only portfolio</h2><div class="tiles"><div><small>Starting cash</small><strong>$500.00</strong></div><div><small>Uncommitted cash</small><strong>$490.16</strong></div><div><small>Hypothetical pairs held</small><strong>1</strong></div><div><small>Theoretical settlement edge (not realized)</small><strong>$0.1579</strong></div></div></section>
+<section class="panel"><h2>Potential complement spreads</h2>
+<table><thead><tr><th>Market</th><th>Shares</th><th>Premium</th><th>Assumed fees</th><th>Theoretical edge</th><th>ROI</th></tr></thead>
+<tbody><tr><td><a href="https://polymarket.com/event/demo-fake-coin" rel="noopener noreferrer" target="_blank">DEMO: Will the test coin exceed its fictional threshold?</a></td><td>10</td><td>$9.4000</td><td>$0.3481</td><td><b>$0.1579</b></td><td>1.60%</td></tr></tbody></table></section>
+<section class="panel"><h2>Diagnostics</h2><div class="summary"><p>Each market needs current, matching YES and NO books with enough ask depth. Rejections below explain discarded markets.</p><ul><li><span>ineligible market</span> <strong>1</strong></li><li><span>insufficient depth</span> <strong>1</strong></li><li><span>nonpositive edge</span> <strong>1</strong></li></ul></div></section>
+<footer><p><b>Important:</b> Paired buys are not atomic. Snapshot data, fee assumptions, settlement exceptions, georestrictions, and disappearing liquidity can invalidate any apparent edge. Virtual entries assume perfect hedge fills; no actual trades or realized profits are generated.</p></footer>
+</main></body></html>
