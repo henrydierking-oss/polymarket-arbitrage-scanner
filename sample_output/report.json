@@ -1,0 +1,35 @@
+{
+  "generated_at_utc": "2026-10-20T06:02:20.309511+00:00",
+  "discovered_markets": 4,
+  "evaluated_books": 3,
+  "books_received": 6,
+  "theoretical_candidates": 1,
+  "reason_counts": {
+    "nonpositive_edge": 1,
+    "insufficient_depth": 1,
+    "ineligible_market": 1
+  },
+  "errors": [],
+  "opportunities": [
+    {
+      "market_id": "DEMO-1",
+      "question": "DEMO: Will the test coin exceed its fictional threshold?",
+      "url": "https://polymarket.com/event/demo-fake-coin",
+      "shares": "10",
+      "yes_best_ask": "0.44",
+      "no_best_ask": "0.49",
+      "yes_avg_ask": "0.45",
+      "no_avg_ask": "0.49",
+      "premium_cost": "9.40",
+      "assumed_fees": "0.348110",
+      "execution_buffer": "0.0940",
+      "assumed_total_cost": "9.842110",
+      "settlement_payout": "10",
+      "theoretical_edge": "0.157890",
+      "roi_pct": "1.604229174435156688962021355",
+      "fee_rate": "0.07",
+      "condition_id": "demo-cond-1"
+    }
+  ],
+  "disclaimer": "Theoretical locked-in complement value IF both legs fill; NOT executable or realized profit."
+}
