@@ -1,0 +1,18 @@
+{
+  "source": "SYNTHETIC EXAMPLE - NOT REAL MARKET DATA",
+  "captured_at": "AUTO",
+  "markets": [
+    {"id": "DEMO-1", "conditionId": "demo-cond-1", "question": "DEMO: Will the test coin exceed its fictional threshold?", "slug": "demo-fake-coin", "active": true, "closed": false, "enableOrderBook": true, "outcomes": "[\"Yes\",\"No\"]", "clobTokenIds": "[\"Y1\",\"N1\"]"},
+    {"id": "DEMO-2", "conditionId": "demo-cond-2", "question": "DEMO: Will the weather be sunny in Fiction City?", "slug": "demo-fiction-weather", "active": true, "closed": false, "enableOrderBook": true, "outcomes": "[\"Yes\",\"No\"]", "clobTokenIds": "[\"Y2\",\"N2\"]"},
+    {"id": "DEMO-3", "conditionId": "demo-cond-3", "question": "DEMO: Thin liquidity fails screening", "slug": "demo-thin-depth", "active": true, "closed": false, "enableOrderBook": true, "outcomes": "[\"Yes\",\"No\"]", "clobTokenIds": "[\"Y3\",\"N3\"]"},
+    {"id": "DEMO-4", "conditionId": "demo-cond-4", "question": "DEMO: Closed market should be skipped", "slug": "demo-closed", "active": true, "closed": true, "enableOrderBook": true, "outcomes": "[\"Yes\",\"No\"]", "clobTokenIds": "[\"Y4\",\"N4\"]"}
+  ],
+  "books": [
+    {"asset_id":"Y1","market":"demo-cond-1","timestamp":"AUTO","asks":[{"price":"0.46","size":"15"},{"price":"0.44","size":"5"}]},
+    {"asset_id":"N1","market":"demo-cond-1","timestamp":"AUTO","asks":[{"price":"0.49","size":"20"}]},
+    {"asset_id":"Y2","market":"demo-cond-2","timestamp":"AUTO","asks":[{"price":"0.55","size":"100"}]},
+    {"asset_id":"N2","market":"demo-cond-2","timestamp":"AUTO","asks":[{"price":"0.52","size":"100"}]},
+    {"asset_id":"Y3","market":"demo-cond-3","timestamp":"AUTO","asks":[{"price":"0.40","size":"2"}]},
+    {"asset_id":"N3","market":"demo-cond-3","timestamp":"AUTO","asks":[{"price":"0.50","size":"100"}]}
+  ]
+}
